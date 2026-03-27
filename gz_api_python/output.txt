@@ -1,0 +1,44 @@
+{
+  "umur": "12 Tahun",
+  "kategori_target": "SD",
+  "nama_menu_makanan": "Nasi Ayam Goreng Lengkuas, Tumis Sayur & Buah Kelengkeng",
+  "deskripsi_menu_makanan": "Kombinasi karbohidrat kompleks dari nasi putih, protein hewani ayam goreng, serat dari tumis wortel-kol, protein nabati dari tempe, serta vitamin dari buah kelengkeng.",
+  "status_validasi_mbg": "ACCEPT",
+  "alasan_ringkas": "Porsi Ideal",
+  "penjelasan_analisis": "Energi mencapai 611 kkal (30.55% dari AKG harian anak laki-laki usia 12 tahun). Komposisi piring makan siang ini sudah memenuhi standar gizi seimbang yang mencakup Karbohidrat, Protein Hewani, Protein Nabati, Sayuran, dan Buah tanpa memicu kantuk atau kelebihan kalori.",
+  "prediksi_komponen_makanan": [
+    {
+      "nama": "Nasi Putih",
+      "estimasi_berat_gram": 170,
+      "makronutrisi": { "kalori": 221.0, "protein_g": 4.1, "lemak_g": 0.5, "karbo_g": 47.6, "serat_g": 0.7, "air_ml": 117.3 }
+    },
+    {
+      "nama": "Ayam Goreng Lengkuas",
+      "estimasi_berat_gram": 90,
+      "makronutrisi": { "kalori": 225.0, "protein_g": 22.5, "lemak_g": 14.4, "karbo_g": 0.0, "serat_g": 0.0, "air_ml": 53.1 }
+    },
+    {
+      "nama": "Tumis Wortel dan Kol",
+      "estimasi_berat_gram": 100,
+      "makronutrisi": { "kalori": 45.0, "protein_g": 1.2, "lemak_g": 2.1, "karbo_g": 7.4, "serat_g": 2.5, "air_ml": 86.8 }
+    },
+    {
+      "nama": "Tempe Goreng",
+      "estimasi_berat_gram": 50,
+      "makronutrisi": { "kalori": 96.0, "protein_g": 9.2, "lemak_g": 4.8, "karbo_g": 4.5, "serat_g": 2.3, "air_ml": 29.2 }
+    },
+    {
+      "nama": "Buah Kelengkeng",
+      "estimasi_berat_gram": 40,
+      "makronutrisi": { "kalori": 24.0, "protein_g": 0.4, "lemak_g": 0.1, "karbo_g": 6.1, "serat_g": 0.4, "air_ml": 33.0 }
+    }
+  ],
+  "total_gizi_porsi": {
+    "kalori_total": 611.0,
+    "protein_total_g": 37.4,
+    "lemak_total_g": 21.9,
+    "karbo_total_g": 65.6,
+    "serat_total_g": 5.9,
+    "air_total_ml": 319.4
+  }
+}

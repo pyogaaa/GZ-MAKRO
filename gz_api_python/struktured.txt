@@ -1,0 +1,24 @@
+lib/
+│
+├── features/                       # 🧩 Semua Fitur Utama Aplikasi
+│   ├── nutrition/                  # 🥗 Fitur Pelacakan Nutrisi (Load Cell + AI)
+│   │   ├── models/                 # Data Class (misal: nutrition_result.dart)
+│   │   ├── providers/              # State Riverpod (misal: nutrition_provider.dart)
+│   │   ├── services/               # Hit API (misal: nutrition_api_service.dart)
+│   │   └── screens/                # UI Tampilan (misal: nutrition_detail_screen.dart)
+│   │
+│   └── profile/                    # 👤 Fitur Profil Pengguna (Anak/Siswa)
+│       ├── models/
+│       ├── providers/
+│       └── screens/
+│
+├── core/                           # ⚙️ Infrastruktur Global (Bisa dipakai semua fitur)
+│   ├── constants/                  # Endpoint API, API Keys, Aset gambar kaku
+│   ├── network/                    # Konfigurasi Http Client (Dio/Http Client)
+│   ├── theme/                      # App Theme (Warna, SofiaPro Font kaku)
+│   └── utils/                      # Fungsi pembantu (Format tanggal, dll)
+│
+├── shared/                         # 🏗️ Widget yang dipakai berulang di banyak tempat
+│   └── widgets/                    # Custom Button, Custom Card, Loading Shimmer
+│
+└── main.dart                       # 🚀 Titik masuk utama aplikasi

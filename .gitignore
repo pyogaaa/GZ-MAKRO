@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+temp_images/
+.env
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.modeV3
+*.scv
+.idea/
+.vscode/
